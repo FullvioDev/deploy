@@ -68,8 +68,9 @@ services:
 
       # Voice dictation (OpenAI)
       OPENAI_API_KEY: ${OPENAI_API_KEY}
-      OPENAI_TRANSCRIBE_MODEL: ${OPENAI_TRANSCRIBE_MODEL:-whisper-1}
-      OPENAI_REPORT_MODEL: ${OPENAI_REPORT_MODEL:-gpt-4o-mini}
+      # Blank overrides let the app select defaults for clinician/owner audio.
+      OPENAI_TRANSCRIBE_MODEL: ${OPENAI_TRANSCRIBE_MODEL:-}
+      OPENAI_REPORT_MODEL: ${OPENAI_REPORT_MODEL:-}
 
       # Phone receptionist (ElevenLabs)
       VOICE_TOOL_SECRET: ${VOICE_TOOL_SECRET}
